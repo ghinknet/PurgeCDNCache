@@ -1,0 +1,37 @@
+log:
+  file:
+    all: "logs/app.log"
+    err: "logs/err.log"
+  max_size: 5
+  max_backups: 100
+  max_age: 30
+  compress: true
+
+platform:
+  qcloud:
+    credentials:
+      secret_id: ""
+      secret_key: ""
+    cdn:
+      paths:
+        - paths:
+            - ""
+          flush_type: "flush"
+          url_encode: false
+          area: ""
+      urls:
+        - urls:
+            - ""
+          url_encode: false
+          area: ""
+    edge_one:
+      zones:
+        - id: ""
+          prefixes:
+            - method: ""
+              targets:
+                - ""
+          urls:
+            - method: ""
+              targets:
+                - ""
